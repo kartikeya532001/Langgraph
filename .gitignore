@@ -1,0 +1,8 @@
+*.env
+__pycache__
+*.pyc
+launch_ssh_tunnel.py
+.venv
+.vscode
+logs/
+bulk_data_exports/

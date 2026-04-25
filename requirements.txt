@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-ollama
+langchain-mcp-adapters
+mcp
+python-dotenv
+boto3
